@@ -5,7 +5,7 @@
 **Author:** Jason Thai  
 **Engine / Language:** Roblox Studio, Luau
 
-A round-based zombie survival shooter built on Roblox using Luau, featuring a custom weapons framework, server-authoritative combat validation, and wave-based AI.
+A story-driven military zombie shooter built on Roblox using Luau, featuring a custom tactical weapons framework, server-authoritative combat validation, and scripted narrative encounters.
 
 ## Gameplay Showcase
 
@@ -23,8 +23,8 @@ A round-based zombie survival shooter built on Roblox using Luau, featuring a cu
 
 ## Architecture & Key Systems
 
-* **ReplicatedStorage (src/ReplicatedStorage)** — Shared weapon configurations, utility modules, and client-server remotes.
-* **ServerScriptService (src/ServerScriptService)** — Server-authoritative game loop, combat validation, and zombie wave AI.
+* **ReplicatedStorage (src/ReplicatedStorage)** — Shared weapon configurations, camera/visual effects modules, and client-server remotes.
+* **ServerScriptService (src/ServerScriptService)** — Server-authoritative combat validation, story progression logic, and zombie AI controllers.
 * **ServerStorage (src/ServerStorage)** — Server-only assets and backend modules.
 
 ## Notice
