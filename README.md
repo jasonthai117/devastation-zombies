@@ -3,8 +3,7 @@
 ![Devastation: Zombies Banner](media/banner.png)
 
 **Author:** Jason Thai  
-**Engine / Language:** Roblox Studio, Luau  
-**Roblox Profile:** [View Profile](https://www.roblox.com/users/1237162892/profile)
+**Engine / Language:** Roblox Studio, Luau
 
 A round-based zombie survival shooter built on Roblox using Luau, featuring a custom weapons framework, server-authoritative combat validation, and wave-based AI.
 
